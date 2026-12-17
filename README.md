@@ -383,24 +383,3 @@ The `.gitignore` excludes:
 | Admin Override | Log in as admin | Can see all cases from all users |
 | Ownership Migration | Admin → Settings → Run Migration | Legacy cases get assigned to their respective users |
 
-### Theme
-| Test | Steps | Expected |
-|---|---|---|
-| Toggle Theme | Click sun/moon icon in header | Smooth switch between dark/light, persists in localStorage |
-| Tooltip Visibility | Hover on charts in both themes | Tooltips readable in both dark and light mode |
-
----
-
-## 📄 License
-
-This project is built for educational and professional forensics use. See [LICENSE](LICENSE) for details.
-
----
-
-<div align="center">
-
-**Built with ❤️ for the cybersecurity community**
-
-[Report Bug](https://github.com/codebysohel/NetForensix-Autonomous-Forensic-AI-Agent/issues) · [Request Feature](https://github.com/codebysohel/NetForensix-Autonomous-Forensic-AI-Agent/issues)
-
-</div>
